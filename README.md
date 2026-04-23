@@ -1,31 +1,55 @@
 # 📊 Consumer Electronics Profitability & Growth Dashboard
 
-## 🧾 Overview
-This project presents a Power BI dashboard analyzing sales performance, customer behavior, and profitability within the consumer electronics space.
+## 🧾 Project Overview
+This project analyzes sales performance, customer behavior, and profitability in the consumer electronics industry using Power BI.
 
-## 🔑 Key Metrics
+The goal is to uncover key drivers of revenue and profit to support better business decision-making.
+
+---
+
+## 🎯 Business Questions
+- Which brands generate the highest profit?
+- Which customer segments are most valuable?
+- How do sales and customer trends change over time?
+
+---
+
+## 📊 Key Metrics
 - Total Revenue: ₦3.11M  
 - Total COGS: ₦2.17M  
 - Total Profit: ₦931.91K  
 - Total Customers: 250  
 
-## 📈 Key Insights
+---
+
+## 🔍 Key Insights
 - Apple leads overall profitability among all brands  
-- Medium-income customers generate the highest profit  
+- Medium-income customers generate the highest returns  
 - Customer activity dipped in February but rebounded in March  
 
-## 🛠 Tools & Skills Used
+---
+
+## 💡 Recommendations
+- Focus marketing efforts on medium-income customers  
+- Prioritize high-performing brands like Apple  
+- Investigate causes of February sales dip  
+
+---
+
+## 🛠 Tools Used
 - Power BI  
 - DAX  
 - Data Modeling  
-- Data Visualization  
+
+---
 
 ## 📸 Dashboard Preview
 ![Dashboard](consumer-electronics-dashboard.png)
 
-## 📂 Files Included
+## Files included
 - Power BI Dashboard (.pbix)
 - Dashboard Image
 
-## 👤 Author
-Kikelomo Adesanya
+## 📂 Files Included
+- Power BI Dashboard (.pbix)
+- Dashboard Image
